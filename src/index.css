@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0B0B0B;
+  --color-card: #151515;
+  --color-gold: #C9A96E;
+  --color-gold-hover: #D7B97D;
+  --color-cream: #F7F2EB;
+  --color-secondary: #B7B2AA;
+  --color-border: #2A2A2A;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@utility bg-background {
+  background-color: var(--color-background);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Accounts for the fixed height of our blurring navbar */
+  }
+  
+  body {
+    background-color: var(--color-background);
+    color: var(--color-secondary);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-cream);
+    font-weight: 400;
+  }
+}
